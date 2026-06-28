@@ -1,0 +1,2 @@
+train_rows,test_rows,test_auc,tn,fp,fn,tp,precision_class1,recall_class1,f1_class1,accuracy
+720,290,0.7846153846153846,224,1,65,0,0.0,0.0,0.0,0.7724137931034483
